@@ -48,6 +48,7 @@ public class SecurityConfig {
     public CorsConfigurationSource corsConfigurationSource() {
         org.springframework.web.cors.CorsConfiguration configuration = new org.springframework.web.cors.CorsConfiguration();
         configuration.setAllowedOrigins(java.util.List.of(
+                "https://scout-mind-five.vercel.app/login",
                 "http://localhost:5173",
                 "http://127.0.0.1:5173",
                 "http://localhost:30080",
