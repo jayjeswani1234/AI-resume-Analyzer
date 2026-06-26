@@ -110,7 +110,7 @@ ScoutMind reimagines the hiring pipeline with AI at every stage:
 
 ## 🗂️ Entity Relationship (ER) Diagram
 
-# SkillSync AI Database Schema
+# ScoutMind AI Database Schema
 
 Below is the complete Entity Relationship Diagram for the platform.
 
