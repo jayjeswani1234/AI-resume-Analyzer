@@ -2,6 +2,12 @@
 
 **An AI-powered hiring platform that uses semantic search and intelligent matching to connect the right candidates with the right jobs — automatically.**
 
+<p align="center"> <a href="https://scout-mind-five.vercel.app/" target="_blank"> <img src="https://img.shields.io/badge/🌐%20Live%20Demo-ScoutMind-success?style=for-the-badge" /> </a> <a href="https://github.com/K-MOHIT1/AirecruitmentScreeningPlatform" target="_blank"> <img src="https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github" /> </a> </p>
+
+<p align="center"> <b>🔗 Live Application:</b><br> https://scout-mind-five.vercel.app/ </p>
+
+<p align="center"> <b>☁️ Deployment</b><br> Frontend → Vercel &nbsp;|&nbsp; Backend → AWS EC2 &nbsp;|&nbsp; Database → PostgreSQL (AWS) &nbsp;|&nbsp; Vector Store → pgvector </p>
+
 ---
 
 ## 📌 Problem Statement
@@ -43,7 +49,7 @@ ScoutMind reimagines the hiring pipeline with AI at every stage:
 ---
 
 ## 📑 Table of Contents
-
+  
 - [📌 Problem Statement](#-problem-statement)
 - [💡 Solution Overview](#-solution-overview)
 - [🛠️ Tech Stack](#️-tech-stack)
